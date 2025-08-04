@@ -1,0 +1,106 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteralPath
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Build output
+/bin/
+/build/
+/dist/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+/logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+Dockerfile.local
+docker-compose.override.yml
+
+# Migration files (if using tools like golang-migrate)
+# migrations/*.sql
+
+# Air (live reload tool) config
+.air.toml
+
+# Test coverage
+coverage.html
+coverage.out
+
+# Profiling data
+*.prof
+
+# Go module cache (uncomment if needed)
+# /pkg/mod/
+
+# Generated files
+*_gen.go
+
+# OS generated files
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# node_modules if you have any frontend assets
+node_modules/
+
+# Optional: Generated sqlc files (uncomment if you want to regenerate them)
+# internal/store/queries.sql.go
+# internal/store/db.go
+# internal/store/models.go
